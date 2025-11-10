@@ -2,4 +2,4 @@
 Tesla INFO
 
 
-device.teslaandroid.com
+http://device.teslaandroid.com
